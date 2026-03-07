@@ -5,6 +5,8 @@ namespace Student.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+
+    // This is the student Controller
     public class StudentController : ControllerBase
     {
         private readonly Service.IStudentService _studentService;
